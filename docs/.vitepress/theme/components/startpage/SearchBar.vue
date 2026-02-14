@@ -59,7 +59,7 @@ function handleInputBlur() {
 
 function handleSubmit() {
   if (!query.value.trim()) return
-  const google = platforms.find((p) => p.name === 'SearX') || platforms[0]
+  const google = platforms.find((p) => p.name === 'SearXNG') || platforms[0]
   if (google)
     window.open(google.url + encodeURIComponent(query.value.trim()), '_self')
 }

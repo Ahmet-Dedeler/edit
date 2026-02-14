@@ -128,7 +128,7 @@ const helpfulDescription = props.heading
   : 'Let us know how helpful this page is.'
 
 const prompt = computed(() => getPrompt())
-const message = computed(() => getMessage(feedback.type!))
+const message = computed(() => feedback.type ? getMessage(feedback.type) : '')
 const toggleCard = () => (isCardShown.value = !isCardShown.value)
 </script>
 

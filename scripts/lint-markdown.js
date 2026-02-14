@@ -303,7 +303,7 @@ files.forEach(file => {
             }
 
             // Check 12: Basic A/An Grammar
-            const aAnMatch = line.match(/\b(a)\s+([aeio]\w+)/i);
+            const aAnMatch = line.match(/\b(a)\s+([aeiou]\w+)/i);
             if (aAnMatch) {
                 const word = aAnMatch[2].toLowerCase();
                 if (word !== 'one') {
@@ -311,7 +311,7 @@ files.forEach(file => {
                 }
             }
 
-            const anAMatch = line.match(/\b(an)\s+([bcdfVkLmMnNpPqQrRsStTvVwWxXyYzZ]\w+)/i);
+            const anAMatch = line.match(/\b(an)\s+([bcdfghjklmnpqrstvwxyz]\w+)/i);
             if (anAMatch) {
                 const word = anAMatch[2];
                 const isAcronym = /^[A-Z0-9]+$/.test(word);
