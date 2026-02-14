@@ -191,9 +191,10 @@ const generateThemeFromColor = (colorName: ColorNames): Theme => {
   }
 }
 
-const normalizeColorName = (colorName: string) =>
-  colorName.replaceAll(/-/g, ' ').charAt(0).toUpperCase() +
-  colorName.slice(1).replaceAll(/-/g, ' ')
+const normalizeColorName = (colorName: string) => {
+  const normalized = colorName.replaceAll(/-/g, ' ')
+  return normalized.charAt(0).toUpperCase() + normalized.slice(1)
+}
 
 onMounted(async () => {
   // apply saved theme on load

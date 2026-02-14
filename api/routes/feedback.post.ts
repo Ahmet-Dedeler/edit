@@ -67,7 +67,7 @@ export default defineEventHandler(async (event) => {
       embeds: [
         {
           color: 3447003,
-          title: getFeedbackOption(type).label,
+          title: getFeedbackOption(type)?.label,
           fields
         }
       ]
